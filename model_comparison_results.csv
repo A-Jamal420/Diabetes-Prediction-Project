@@ -1,0 +1,14 @@
+Model,Type,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Train Time (s)
+Gradient Boosting,Ensemble (Boosting),0.7059,0.3164,0.7954,0.4527,0.8198,88.63
+XGBoost,Ensemble (Boosting),0.7094,0.3184,0.7889,0.4537,0.8195,2.04
+Hist Gradient Boosting,Ensemble (Boosting),0.7077,0.3177,0.7937,0.4538,0.8194,2.8
+Stacking Ensemble,Ensemble (Stacking),0.7139,0.3213,0.7829,0.4556,0.8189,33.26
+Voting Ensemble (Soft),Ensemble (Voting),0.7229,0.3271,0.7682,0.4589,0.8183,8.33
+Extra Trees,Ensemble (Bagging),0.7315,0.3312,0.7418,0.458,0.8143,9.21
+Bagging Classifier,Ensemble (Bagging),0.7243,0.326,0.7514,0.4547,0.814,21.19
+Random Forest,Ensemble (Bagging),0.7502,0.3442,0.6997,0.4614,0.8137,8.36
+Logistic Regression,Individual,0.7191,0.3227,0.7616,0.4533,0.8129,0.37
+AdaBoost,Ensemble (Boosting),0.6992,0.3085,0.7792,0.442,0.8045,28.06
+Decision Tree,Individual,0.6984,0.3071,0.7738,0.4397,0.7997,1.72
+Naive Bayes,Individual,0.7119,0.3104,0.7233,0.4344,0.7818,0.11
+KNN (k=7),Individual,0.6789,0.2851,0.7296,0.41,0.761,0.02
